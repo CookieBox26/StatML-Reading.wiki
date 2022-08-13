@@ -1,0 +1,43 @@
+# Asymptotic Statistics 輪読会
+
+### 形式
+発表者が何か資料を用意して話す (資料の形式は自由)。
+
+### 読む章
+2章から読む。
+
+### 担当
+|  回  |  日  |  範囲  |
+| ---- | ---- | ---- |
+|  1  |  8/27 (土)  |  2.1, 2.2, 2.3  |
+|  2  |  TBD  |  2.4, 2.5, 2.6, 2.7, 2.8, 2.9   |
+
+
+### (参考) 章立て
+```
+1 Introduction
+2 Stochastic Convergence
+3 Delta Method
+4 Moment Estimators
+5 M–and Z-Estimators
+6 Contiguity
+7 Local Asymptotic Normality
+8 Efficiency of Estimators
+9 Limits of Experiments
+10 Bayes Procedures
+11 Projections
+12 U -Statistics
+13 Rank, Sign, and Permutation Statistics
+14 Relative Efficiency of Tests
+15 Efficiency of Tests
+16 Likelihood Ratio Tests
+17 Chi-Square Tests
+18 Stochastic Convergence in Metric Spaces
+19 Empirical Processes
+20 Functional Delta Method
+21 Quantiles and Order Statistics
+22 L-Statistics
+23 Bootstrap
+24 Nonparametric Density Estimation
+25 Semiparametric Models
+```
