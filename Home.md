@@ -1,7 +1,7 @@
 # StatML-Reading ワークスペースについて
 
 ## 趣旨
-StatML-Reading は、このページのリストにある教科書を読み進める方が感想や疑問点などを共有して互いに励みにすることを目的とした Slack ワークスペースです。もし輪読会希望者が複数いればオンライン輪読会も開催予定です。もくもく会も開催予定です。  
+StatML-Reading は、このページのリストにある教科書及び関連分野を勉強する方が感想や疑問点などを共有して互いに励みにすることを目的とした Slack ワークスペースです。もし輪読会希望者が複数いればオンライン輪読会も開催予定です。もくもく会も開催予定です。  
 
 ## 参加方法
 - 本ページ下部の注意事項を読み、同意してください。
@@ -15,10 +15,10 @@ https://join.slack.com/t/statml-reading/shared_invite/zt-1djfkhfat-CZPJeR7nOp7yA
 このリンクは2022年8月中に有効期限が切れます。切れていたら管理者に連絡ください。
 
 ## 教科書リスト
-|  教科書  | チャンネル名 | 備考 |
-| ---- | ---- | ---- |
-| Foundations of Machine Learning, second edition | book-mohri-et-al-2018 | 書籍リンク(オンライン版): https://cs.nyu.edu/~mohri/mlbook/<br/>書籍リンク(amazon): https://www.amazon.co.jp/Foundations-Machine-Learning-Adaptive-Computation/dp/0262039400  |
-|  Asymptotic Statistics | book-vaart-2000 | 書籍リンク(amazon): https://www.amazon.co.jp/Asymptotic-Statistics-Statistical-Probabilistic-Mathematics/dp/0521784506  |
+|  教科書  | チャンネル名 | 備考 | 輪読会 |
+| ---- | ---- | ---- | ---- |
+| Foundations of Machine Learning, second edition | book-mohri-et-al-2018 | 書籍リンク(オンライン版): https://cs.nyu.edu/~mohri/mlbook/<br/>書籍リンク(amazon): https://www.amazon.co.jp/Foundations-Machine-Learning-Adaptive-Computation/dp/0262039400  | （現在開催予定なし） |
+|  Asymptotic Statistics | book-vaart-2000 | 書籍リンク(amazon): https://www.amazon.co.jp/Asymptotic-Statistics-Statistical-Probabilistic-Mathematics/dp/0521784506  | [[rindokukai_book_vaart_2000]] |
 
 手探りでの運用なのでさしあたり上の2冊のみ想定しています。上の本の別の版、上の本と同じトピックの別の本を読む方も歓迎します（細かな疑問点は共有できないかもしれませんが）。その他の統計学、統計的機械学習関連の本について random チャンネルに投稿いただくなども歓迎します。
 
