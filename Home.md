@@ -10,8 +10,8 @@ StatML-Reading は、統計・機械学習理論の感想や疑問点などを�
 - 本の感想や疑問点をお好きなときに投稿していただいても構いません（管理者があまり投稿できていません）。
 
 ## Slack 招待リンク
-https://join.slack.com/t/statml-reading/shared_invite/zt-1jvgxmhcx-0kXgxqxC3ba8vl5c7Ptj5Q  
-このリンクは2022年12月中に有効期限が切れます。切れていたら管理者に連絡ください。
+https://join.slack.com/t/statml-reading/shared_invite/zt-1sn3bx19t-tVV9G3j9jwRrOo8lhqHMVw 
+このリンクは2023年4月を過ぎたらそのうち有効期限が切れます。切れていたら管理者に連絡ください。
 
 ## 教科書リスト
 
