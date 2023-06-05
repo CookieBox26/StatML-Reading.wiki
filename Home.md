@@ -10,8 +10,7 @@ StatML-Reading は、統計・機械学習理論の感想や疑問点などを�
 - 本の感想や疑問点をお好きなときに投稿していただいても構いません（管理者があまり投稿できていません）。
 
 ## Slack 招待リンク
-https://join.slack.com/t/statml-reading/shared_invite/zt-1sn3bx19t-tVV9G3j9jwRrOo8lhqHMVw  
-このリンクは2023年4月を過ぎたらそのうち有効期限が切れます。切れていたら管理者に連絡ください。
+Slack に参加したい方はこのページの一番下の連絡先から管理者に DM ください（ここに招待リンクを張っていましたが有効期限が切れる度に更新するのが面倒になりました……）。
 
 ## 教科書リスト
 
@@ -21,12 +20,11 @@ https://join.slack.com/t/statml-reading/shared_invite/zt-1sn3bx19t-tVV9G3j9jwRrO
 |  教科書  | チャンネル名 | 備考 | 輪読会 |
 | ---- | ---- | ---- | ---- |
 |  Asymptotic Statistics | book-vaart-2000 | 書籍リンク(amazon): https://www.amazon.co.jp/Asymptotic-Statistics-Statistical-Probabilistic-Mathematics/dp/0521784506  | [[rindokukai_book_vaart_2000]] |
-| Foundations of Machine Learning, second edition | book-mohri-et-al-2018 | 書籍リンク(オンライン版): https://cs.nyu.edu/~mohri/mlbook/<br/>書籍リンク(amazon): https://www.amazon.co.jp/Foundations-Machine-Learning-Adaptive-Computation/dp/0262039400  | 2023年4月現在、輪読希望者が集まっていないため未開催。開催予定なし。 |
+| Foundations of Machine Learning, second edition | book-mohri-et-al-2018 | 書籍リンク(オンライン版): https://cs.nyu.edu/~mohri/mlbook/<br/>書籍リンク(amazon): https://www.amazon.co.jp/Foundations-Machine-Learning-Adaptive-Computation/dp/0262039400  | 2023年6月現在、輪読希望者が集まっていないため未開催。開催予定なし。 |
 
 「同じ教科書を持っているが放置している」などという方はどうぞ。  
-ただし2023年4月現在、一番上の教科書以外は非アクティブです。  
-<s>軽い読み会ならできるかもしれませんのでご相談ください。</s> 管理者多忙のため軽い読み会もできなさそうです。  
-上記以外の本は、もし管理者がもっていたら/興味があったら追加するかもしれませんのでご相談ください。
+ただし2023年6月現在、一番上の教科書以外は非アクティブです。  
+<s>軽い読み会ならできるかもしれませんのでご相談ください。</s> 管理者多忙のため軽い読み会もできなさそうです。上記以外の本は、もし管理者がもっていたら/興味があったら追加するかもしれませんのでご相談ください。
 
 ## 注意事項
 - 他の参加者への迷惑行為（個人情報の収集、各種団体への勧誘ほか管理者が迷惑行為と判断した行為）を一切禁止します（Slack 内外問わず）。管理者が迷惑行為者と判断した場合、ワークスペースからアカウント解除することがあります。
